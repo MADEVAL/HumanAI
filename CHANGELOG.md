@@ -2,6 +2,11 @@
 
 All notable changes to Human-AI are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Changed
+- Description no longer points Ukrainian prose to another skill: Ukrainian is one of the nine supported languages.
+
 ## [4.1.1] - 2026-11-07
 
 ### Fixed

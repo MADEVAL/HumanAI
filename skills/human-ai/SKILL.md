@@ -1,6 +1,6 @@
 ---
 name: human-ai
-description: "Rewrites AI-generated text so it sounds human-written in 9 languages: English, Russian, Ukrainian, German, French, Spanish, Portuguese, Italian, Polish. Full pipeline: pre-flight → cleanup → specificity → tone → rhythm → proofread. 15 task-specific scenarios. Use for articles, posts, landing pages, commercial copy, translations, SEO content, emails, press releases, memos, grant proposals, creative writing - any text that currently 'smells like AI.' Do NOT use for text that must stay verbatim (legal, medical, safety) or for editing Ukrainian prose - use humanizer-ua instead."
+description: "Rewrites AI-generated text so it sounds human-written in 9 languages: English, Russian, Ukrainian, German, French, Spanish, Portuguese, Italian, Polish. Full pipeline: pre-flight → cleanup → specificity → tone → rhythm → proofread. 15 task-specific scenarios. Use for articles, posts, landing pages, commercial copy, translations, SEO content, emails, press releases, memos, grant proposals, creative writing - any text that currently 'smells like AI.' Do NOT use for text that must stay verbatim (legal, medical, safety)."
 license: MIT
 compatibility: Plain Markdown. Optional Python 3.10+ for the validation scripts in scripts/.
 metadata:
